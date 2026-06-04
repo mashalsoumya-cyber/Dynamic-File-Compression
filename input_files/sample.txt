@@ -1,0 +1,36 @@
+Dynamic File Compression Utility
+
+This sample file is intentionally repetitive.
+Compression works well when common symbols, words, and byte patterns repeat.
+Huffman Coding gives short binary codes to frequent bytes and longer codes to rare bytes.
+
+DSA concepts used:
+- HashMap for frequency counting
+- Min Heap / Priority Queue for greedy merging
+- Binary Tree for prefix codes
+- File handling for compression and decompression
+
+compression compression compression
+huffman huffman huffman
+data data data data
+
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=started
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished
+2026-06-04 INFO user=student action=compress file=sample.txt status=finished

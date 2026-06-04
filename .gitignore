@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+compressed_files/*
+decompressed_files/*
+outputs/*
+!compressed_files/.gitkeep
+!decompressed_files/.gitkeep
+!outputs/.gitkeep
+

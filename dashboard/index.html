@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Easy File Compression Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero">
+        <div>
+          <p class="tag">Student DSA Project</p>
+          <h1>File Compression Made Simple</h1>
+          <p class="subtitle">
+            Type text, click compress, and see how Huffman Coding reduces file size.
+          </p>
+        </div>
+        <div class="hero-card">
+          <span>Project</span>
+          <strong>Dynamic File Compression Utility</strong>
+        </div>
+      </section>
+
+      <section class="steps">
+        <article>
+          <span>1</span>
+          <strong>Add Text</strong>
+          <p>Use the sample or paste your own text.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <strong>Compress</strong>
+          <p>The app counts letters and builds Huffman codes.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <strong>Compare</strong>
+          <p>Check original size, compressed size, and saved space.</p>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <div class="panel input-panel">
+          <div class="panel-title">
+            <h2>Your Input File</h2>
+            <button id="loadSample">Use Sample Text</button>
+          </div>
+          <textarea id="content" spellcheck="false" aria-label="Input text"></textarea>
+          <button id="runAll" class="big-button">Compress Now</button>
+        </div>
+
+        <div class="panel result-panel">
+          <div class="panel-title">
+            <h2>Compression Result</h2>
+            <span id="status">Ready</span>
+          </div>
+
+          <div class="score">
+            <div>
+              <span>Space Saved</span>
+              <strong id="savedPercent">0%</strong>
+            </div>
+            <p id="resultLine">Click Compress Now to see the result.</p>
+          </div>
+
+          <div class="metrics">
+            <article>
+              <span>Original Size</span>
+              <strong id="originalBytes">0 B</strong>
+            </article>
+            <article>
+              <span>Huffman Size</span>
+              <strong id="huffmanBytes">0 B</strong>
+            </article>
+            <article>
+              <span>Dynamic Size</span>
+              <strong id="dynamicBytes">0 B</strong>
+            </article>
+          </div>
+
+          <canvas id="chart" width="620" height="250"></canvas>
+
+          <div class="explain">
+            <h3>What happened?</h3>
+            <p id="explanation">
+              Huffman Coding gives short binary codes to repeated characters and longer codes to rare characters.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel learn">
+        <h2>Simple Project Explanation</h2>
+        <div class="learn-grid">
+          <div>
+            <strong>Data Structure</strong>
+            <p>Dictionary stores frequency. Min heap builds the tree. Binary tree stores codes.</p>
+          </div>
+          <div>
+            <strong>Algorithm</strong>
+            <p>Huffman Coding is greedy because it always joins the two least frequent nodes first.</p>
+          </div>
+          <div>
+            <strong>Final Output</strong>
+            <p>The compressed file can be decompressed again to recover the original text.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
